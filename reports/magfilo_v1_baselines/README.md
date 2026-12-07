@@ -1,5 +1,22 @@
 # MAGFiLO v1.0 - Partial Baseline Results
 
+<!-- mask2former-update-start -->
+## Current snapshot: 2026-12-07
+
+**30 completed runs across six methods in this report.**
+
+Mask2Former completed all five seeds (3020–3024)
+using the full 368,750-iteration training schedule.
+
+- Validation global PQ: 0.211261 ± 0.017555
+- Test global PQ: 0.208687 ± 0.020828
+- Validation-selected decoder settings preserved for test.
+- All five validation and test result pairs are archived.
+- QueryInst results are maintained separately.
+
+The earlier snapshot below is retained for experiment history.
+<!-- mask2former-update-end -->
+
 Snapshot: 2026-12-02
 
 **25 completed runs across 5 methods.**
